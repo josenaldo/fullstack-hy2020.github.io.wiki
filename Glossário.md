@@ -12,7 +12,7 @@
 | Full-stack web development | Desenvolvimento Web Full Stack |
 | função callback | função callback |
 | handle | gerenciar ou manipular |
-| handler | gerenciar ou manipulador |
+| handler | gerenciador ou manipulador |
 | multi-threaded | linha de execução múltipla |
 | NB | Obs. |
 | notes | notas |
