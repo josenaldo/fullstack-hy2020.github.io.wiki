@@ -43,15 +43,15 @@ git clone https://github.com/mayconblopes/fullstack-hy2020.github.io.git
 
 Ao clonar o projeto, você terá a seguinte estrutura de pastas:
 
-![Image](images/estrutura-pastas.png)
+![Image](/images/estrutura-de-pastas.png)
 
 Os conteúdos a serem traduzidos estão na pasta _content_, que está dentro da pasta _src_
 
-![Image](images/pasta-src.png)
+![Image](/images/pasta-src.png)
 
 ___Nota importante:___ todos os títulos das partes estão contidos no arquivo _partnavigation.js_.
 
-![Image](images/partnavigation.png)
+![Image](/images/partnavigation-file.png)
 
 ## Mude para a branch ptbr-translation
 
@@ -212,15 +212,15 @@ Por exemplo, se estiver usando o VS Code:
 
 1- Selecione o arquivo em português e marque-o como 'Select for compare'
 
-![Image](images/diff01.png)
+![Image](/images/diff01.png)
 
 2- Selecione o arquivo em inglês e marque-o como 'Compare with selected'
 
-![Image](images/diff02.png)
+![Image](/images/diff02.png)
 
 3- Veja, no editor, o arquivo em PTBR no lado esquerdo e o arquivo em EN no lado direito. As alterações feitas no arquivo em PTBR estarão marcadas em vermelho. No lado direito, as alterações estarão marcadas em verde.
 
-![Image](images/diff03.png)
+![Image](/images/diff03.png)
 
 ### Fazendo o commit das alterações
 
@@ -248,15 +248,15 @@ git push
 
 Após fazer o push, você pode criar o pull request. Para isso, acesse o repositório no github e clique no botão `Compare & pull request`.
 
-![Image](images/pr01.png)
+![Image](/images/pr01.png)
 
 Na tela seguinte, você pode verificar se o pull request está correto. Se estiver, clique no botão `Create pull request`.
 
-![Image](images/pr02.png)
+![Image](/images/pr02.png)
 
 Ptesre bastante atenção no base repository e no base branch. Eles devem estar apontando para o repositório e branch corretos. No caso, o repositório é o `fullstack-hy2020.github.io` e a branch é a `ptbr-translation`.
 
-![Image](images/pr03.png)
+![Image](/images/pr03.png)
 
 Após criar o pull request, você pode verificar se o pull request foi criado corretamente.
 
