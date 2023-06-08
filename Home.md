@@ -2,9 +2,9 @@
 
 Welcome to the fullstack-hy2020.github.io wiki!
 
-- [Como trabalhar neste projeto](Como-trabalhar-nesse-projeto.md)
-- [Termos que devem ser mantidos em inglês](Termos-que-devem-ser-mantidos-em-ingles.md)
-- [Glossario](Glossario.md)
+- [Como trabalhar neste projeto](Como-trabalhar-nesse-projeto)
+- [Termos que devem ser mantidos em inglês](Termos-que-devem-ser-mantidos-em-ingles)
+- [Glossario](Glossario)
 
 ## Links
 
